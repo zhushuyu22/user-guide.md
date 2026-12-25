@@ -1,1 +1,31 @@
 # user-guide.md
+# User Guide
+This guide explains how to use Doubao as an assistant for drafting and revising technical documentation.
+## 1. Prepare your writing task
+Before starting, prepare:
+- The type of document you need, such as a quick start or user guide
+- Your main writing goal
+- The intended readers
+- Requirements for tone, length, and style
+- Your draft text, if you already have one
+## 2. Write a clear prompt
+Tell Doubao what you want it to do. Include the task, audience, and rules.
+Example:
+> Revise the following quick-start section for first-time users. Keep the language clear and direct. Use no more than 150 words. Remove informal expressions.
+## 3. Review the response
+Read the returned text and check:
+- Does it answer the user's question?
+- Is each step clear and actionable?
+- Does it follow the required length and style?
+- Are technical terms and instructions accurate?
+Do not paste the response directly into your document without checking it.
+## 4. Revise and save your work
+Keep the first draft and the revised version. Save the revised text in user-guide.md, then record what you changed and why.
+## 5. Add an image
+Use a screenshot to show readers where to enter their prompt and review the response. Store it in an images folder and insert it with:
+![Prompt example for revising technical documentation](images/prompt-example.png)
+## 6. Common problems
+- **The answer is too general:** Add the audience, purpose, and specific document rules.
+- **The answer is too long:** Give a word limit.
+- **The tone is too casual:** Ask Doubao to use clear, formal, reader-focused language.
+- **The result contains an error:** Correct it yourself or ask Doubao to revise the specific part.
